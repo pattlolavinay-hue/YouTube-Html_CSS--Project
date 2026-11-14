@@ -1,0 +1,73 @@
+.bts-button{
+    background-color: rgb(104, 6, 6);
+    color: white;
+    padding-left:25px;
+    padding-right:25px;
+    padding-top:20px;
+    padding-bottom:20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+.bts-button:hover{
+    opacity: 0.7;
+}
+.bts-button:active{
+    background-color: red;
+    opacity: 1;
+}
+/* .bts-button:hover{   ----> work when cursor is pointed on the button / element
+        opacity: 0.7;    ---> creates invisibility 
+                            when cursor moved on to the button or element
+    }
+    .bts-button:active{ ----> works when you click on the button or element
+        opacity: 0.5;    ---> creates invisibility
+                            when button or element is selected/clicked
+                            range : 0-1; 0--> totally invisible
+                                        1--> clearly visible
+    } 
+*/
+.jn{
+    background-color: white;
+    color: rgb(6, 120, 169);
+    padding-left:25px;
+    padding-right:25px;
+    padding-top:20px;
+    padding-bottom:20px;
+    border-color: rgb(22, 133, 169);
+    border-style: solid;
+    border-radius: 20px;
+    border-width: 2px;
+    cursor: pointer;
+    margin-left: 8px;
+    transition: background-color 0.5s,
+        color 0.5s;
+    /* transition --> makes smooth changes/ transitions for the given style */
+}
+.jn:hover {
+    background-color: rgb(6, 120, 169);
+    color: white;
+}
+.jn:active{
+    opacity: 0.6;
+}
+
+.shr{
+    background-color: rgb(53, 45, 164);
+    color:white;
+    padding-left:25px;
+    padding-right:25px;
+    padding-top:20px;
+    padding-bottom:20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-left: 10px;
+    font-weight: bolder;
+}
+.shr:active{
+    background-color: rgb(0, 174, 255);
+    color: white;
+    transition: background-color 0.15s,
+}

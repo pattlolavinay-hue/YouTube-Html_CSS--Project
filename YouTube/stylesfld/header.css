@@ -1,0 +1,182 @@
+.searchbar{
+    display: flex;
+    flex: 1;
+    font-size: medium;
+    border-width: 1px;
+    border-color: rgb(214, 220, 226);
+    border-style: solid;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-right: 0;
+    height:27px;
+    width: 73px;
+}
+.searchbar::placeholder{
+    display: flex;
+    justify-content: center;
+    font-family: Roboto, Arial;
+    padding-left: 12px;
+    margin-left: 100px;
+}
+.header{
+    background-color: white;
+    height: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgb(222, 222, 222);
+    padding-top: 10px;
+    position: fixed;
+    top:0;
+    left : 0px;
+    right : 0px;
+    padding-left: 10px;
+    z-index: 1;
+}
+.left{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    margin-bottom: 10px;
+    padding-right: 10px;
+}
+.menu{
+    height: 24px;
+    margin-left: 16px;
+}
+.menu:hover{
+    cursor: pointer;
+}
+.logo_youtube{
+    height: 20px;
+    margin-left: 24px;
+}
+.middle{
+    display: flex;
+    align-items: center;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    max-width: 500px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.search_button{
+    margin-top: 2px;
+    height: 25px;
+    width: 50px;
+}
+.search_icon{
+    border-width: 1.2px; 
+    border-color: rgb(214, 220, 226);
+    border-style: solid;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px; 
+    border-left: 1px; 
+}
+.search_icon, .voice_icon{
+    display: flex;
+    position : relative;
+    left : -50;
+}
+.search_icon .tooltip, .voice_icon .tooltip, .upload_button .tooltip,
+.youtube_app_button .tooltip, .notify_button .tooltip, .profile_button .tooltip
+{
+    position: absolute;
+    background-color: gray;
+    color: white;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top : 4px;
+    padding-bottom : 4px;
+    border-radius: 10px;
+    font-size: 12px;
+    bottom:-40px;
+    opacity: 0;
+    transition: 0.4s;
+    pointer-events: none;
+    white-space: nowrap;
+    justify-content: center;
+    align-items: center;
+}
+.search_icon:hover .tooltip, .voice_icon:hover .tooltip, .upload_button:hover .tooltip,
+.youtube_app_button:hover .tooltip, .notify_button:hover .tooltip, .profile_button:hover .tooltip
+{
+    opacity: 1;
+}
+.search_icon:hover, .voice_icon:hover, .upload_button:hover, 
+.youtube_app_button:hover, .notify_button:hover, .profile_button:hover,
+.logo_youtube:hover
+{
+    cursor: pointer;
+}
+.voice_button{
+    height: 27px;
+    width: 25px;
+}
+.voice_icon{
+    margin-left: 10px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    border-style: solid;
+    border-color: rgb(214, 220, 226);
+    border-width: 1px;
+    background-color: rgb(242, 240, 240);
+}
+.right{
+    display: flex;
+    align-items: center;
+    justify-content:  right;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    margin-left: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+.upload_button, .youtube_app_button, .notify_button{
+    display: flex;
+    position : relative;
+    margin-top: 2px;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    margin-left: 2px;
+    background-color: white;
+    border-width: 0px;
+}
+.upload_icon, .ytapp_icon{
+    margin-top: 2px;
+    width: 25px;
+}
+.notify_icon{
+    margin-top: 2px;
+    width: 25px;
+    position : relative;
+}
+.notify-cnt{
+    position : absolute;
+    background-color: rgb(197, 15, 15);
+    color: white;
+    font-family: Roboto, Arial;
+    border-radius: 100%;
+    width: 20px;
+    right : 0px;
+    top : 2px;
+}
+.profile_button{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-width: 0px;
+}
+.profile_icon{
+    margin-top: 4px;
+    width: 30px;
+    border-radius: 40px;
+}
+
